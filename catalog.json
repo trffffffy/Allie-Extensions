@@ -1,0 +1,392 @@
+[
+  {
+    "id": "ai-receipt",
+    "name": "AI Stats",
+    "version": "1.0.14",
+    "summary": "Everything about you and AI, printed as a receipt.",
+    "description": "A receipt for your AI life. AI Stats reads your AI coding sessions (Claude Code and Codex, more on the way) and your git history on this Mac and prints what it adds up to: hours with AI today, this week and all time, what it would have cost at API prices next to what your plan cost, words the AI wrote you against words you typed, commits with an AI co-author, lines of AI code still in your repos, your busiest hour and day, your longest session and streak, and nights you were still going past midnight.\n\nThe shelf widget shows the total and two highlights; Receipt opens the whole thing on the shelf. Pick any day from the strip under the title and the receipt becomes that day's, every number typing itself out. Tap the barcode for Rewards: dozens of achievements, each with silver, gold and a holographic platinum tier, dated the day you actually earned them; new ones drop a notch card with confetti.\n\nSettings: refresh every 1, 6, 12 or 24 hours, your plan, themes for the numbers (holidays included), and a switch for every section of the receipt.\n\nEverything stays on this Mac. No network at all. It reads transcripts and git history read-only and saves only counts, never what you or the AI wrote; word stats keep plain dictionary words and skip anything that looks like a secret, path, address, link or ID.",
+    "category": "Productivity",
+    "capabilities": [
+      "hud",
+      "expanded-surface",
+      "shelf-read",
+      "shelf-write"
+    ],
+    "surfaces": [
+      "shelf-widget",
+      "expanded-surface",
+      "hud",
+      "settings-pane"
+    ],
+    "iconPath": null,
+    "downloadURL": "https://raw.githubusercontent.com/trffffffy/Allie-Extensions/main/releases/ai-receipt.droplet.zip",
+    "localSourceDir": null
+  },
+  {
+    "id": "batteries",
+    "name": "Batteries",
+    "version": "1.0.11",
+    "summary": "Battery levels for every device on your shelf",
+    "description": "Batteries shows the charge of your Mac and every connected Bluetooth device, including AirPods, Magic Keyboard, Magic Mouse, Magic Trackpad, headphones and game controllers, in one shelf widget. Each device gets a ring with its level and a charging badge; scroll sideways to see them all. Levels come from Bluetooth, AirPods broadcasts and, with libimobiledevice installed, your iPhone or iPad.\n\nWhen a device drops below the level you choose, Batteries shows a HUD in the notch once, and stays quiet until that device has recovered. Your Mac's own battery is left to Droppy's Battery Low alert, so it is never announced twice. Alerts can be turned off per device, and the refresh interval is up to you. A device that stops responding stays listed, dimmed, for a day instead of vanishing.",
+    "category": "system",
+    "capabilities": [
+      "hud"
+    ],
+    "surfaces": [
+      "shelf-widget",
+      "settings-pane",
+      "hud"
+    ],
+    "iconPath": null,
+    "downloadURL": "https://raw.githubusercontent.com/trffffffy/Allie-Extensions/main/releases/batteries.droplet.zip",
+    "localSourceDir": null
+  },
+  {
+    "id": "breather",
+    "name": "Breather",
+    "version": "1.0.8",
+    "summary": "Gentle eye, stretch and water breaks that skip your calls",
+    "description": "Breather reminds you to rest your eyes with the 20-20-20 rule, to stand up and stretch, and to drink some water, each on its own interval. A reminder arrives as a small card in the notch with a varied exercise and a countdown, and goes away on its own; answer it with Done or Snooze right on the card or on the shelf widget.\n\nThree daily rings fill toward low, adjustable goals and reset at midnight. A streak counts the days you reach half your goals, with one grace day a week, and a short card marks a closed ring or a milestone. On Monday the widget shows a one-line recap of last week.\n\nIt stays out of your way. Reminders wait while your microphone or camera is in use and come back two minutes after the call ends. Stepping away from the keyboard counts as a break, timers pause while the screen is locked or asleep, and you can pause everything for an hour.",
+    "category": "productivity",
+    "capabilities": [
+      "hud",
+      "sound-playback",
+      "shelf-read"
+    ],
+    "surfaces": [
+      "shelf-widget",
+      "live-activity",
+      "settings-pane",
+      "hud"
+    ],
+    "iconPath": null,
+    "downloadURL": "https://raw.githubusercontent.com/trffffffy/Allie-Extensions/main/releases/breather.droplet.zip",
+    "localSourceDir": null
+  },
+  {
+    "id": "calculator",
+    "name": "Calculator",
+    "version": "1.0.12",
+    "summary": "Apple-style basic and scientific calculator in your notch",
+    "description": "Calculator brings Apple's native macOS calculator experience directly into Droppy's notch and island shelf, with both Basic and Scientific (mathematical) views.\n\nSwitch smoothly between the classic 4x5 Basic pad and the full 10x5 Scientific pad with powers, roots, logarithms, trigonometry (DEG/RAD), hyperbolic functions, factorials, memory registers (mc, m+, m-, mr), parentheses, scientific notation (EE), and a 2nd function bank. Type directly from your Mac keyboard with live button feedback, see full expressions with live previews, click the display to copy results, and browse or reuse past calculations in the built-in history tape.\n\nAdapts cleanly to solo notch-wrapped, Dynamic Island, OLED Camera Island, and paired multi-widget shelf rows, and lets you customize default view, accent color, button shape, precision, angle unit, and shelf behavior in Settings.",
+    "category": "Productivity",
+    "capabilities": [
+      "shelf-write",
+      "clipboard-write",
+      "global-shortcuts"
+    ],
+    "surfaces": [
+      "shelf-widget",
+      "settings-pane"
+    ],
+    "iconPath": "icons/calculator.png",
+    "downloadURL": "https://raw.githubusercontent.com/trffffffy/Allie-Extensions/main/releases/calculator.droplet.zip",
+    "localSourceDir": null
+  },
+  {
+    "id": "devly",
+    "name": "Devly",
+    "version": "1.0.9",
+    "summary": "Run Devly's developer tools from the shelf",
+    "description": "Devly's developer tools, right on the shelf: Base64, JSON, hashes, UUIDs, JWTs, URL encoding, QR codes and 50 more. Type or paste, pick a tool, and copy the result.\n\nThis widget is a companion to Devly, a developer toolkit on the Mac App Store. It sends your text to Devly, which runs the tool on this Mac and sends the result back. Nothing leaves your Mac.\n\nNeeds Devly 2.3 or later, with \u201cAllow Droppy to Run Tools\u201d turned on in Devly's Settings. Get Devly: https://apps.apple.com/us/app/devly/id6759269801",
+    "category": "Productivity",
+    "capabilities": [
+      "clipboard-write"
+    ],
+    "surfaces": [
+      "shelf-widget",
+      "settings-pane"
+    ],
+    "iconPath": "icons/devly.png",
+    "downloadURL": "https://raw.githubusercontent.com/trffffffy/Allie-Extensions/main/releases/devly.droplet.zip",
+    "localSourceDir": null
+  },
+  {
+    "id": "dockdoor",
+    "name": "DockDoor",
+    "version": "1.0.35",
+    "summary": "DockDoor's Dock previews and window switcher, by ejbills",
+    "description": "DockDoor brings live window previews to the Dock and a window switcher that replaces the one macOS never gave you. This droplet is DockDoor's own source, ported into Droppy as one external droplet with the author's permission.\n\nHover an app in the Dock and its windows appear above it: click one to switch, close, minimize or quit it, or use the traffic lights on the card. Hold the switcher's shortcut to cycle through every open window, search by title, and switch with the modifier release, Return or a click. A second trigger can open the same switcher filtered to one app or one Space.\n\nDockDoor's media and calendar widgets take the place of previews on the Dock icon that owns them, and its active-app indicator marks the frontmost app on the Dock. Every option DockDoor had for the switcher and the previews is on the droplet's pages, rebuilt as Droppy's native grouped settings, with Droppy's Dynamic Glass behind the preview panel by default.\n\nDockDoor Pro and the donation page are linked on the Support page: both go straight to DockDoor's developer. DockDoor is GPL-3.0; the port is published in the Droplet Store under the same licence.",
+    "category": "system",
+    "capabilities": [
+      "accessibility",
+      "screen-capture",
+      "global-shortcuts",
+      "calendars",
+      "apple-events",
+      "network-client"
+    ],
+    "surfaces": [
+      "settings-pane"
+    ],
+    "iconPath": null,
+    "downloadURL": "https://raw.githubusercontent.com/trffffffy/Allie-Extensions/main/releases/dockdoor.droplet.zip",
+    "localSourceDir": null
+  },
+  {
+    "id": "dropclip",
+    "name": "DropClip",
+    "version": "2.2.47",
+    "summary": "Select text anywhere, act on it instantly",
+    "description": "Select text anywhere and a pill appears beside it with copy, search, AI rewrite and every action you set up, on Droppy's own Dynamic Glass. Hold the mouse to summon it, or press its shortcut to search every action; add your own snippets, links and scripts, install extensions from a file, and bring your own AI provider or run one on your Mac.\n\nDropClip runs inside Droppy, so there is no separate app to install. Every setting is a page of Droppy's own Settings window, under DropClip, and every shortcut is on Droppy's Shortcuts page. Coming from the standalone OpenClip app, import your compatible settings, actions, shortcuts, extensions and saved AI keys with one click in DropClip's settings, then restart Droppy to apply them. Based on OpenClip by Ganesh M, under the MIT License.",
+    "category": "Productivity",
+    "capabilities": [
+      "accessibility",
+      "apple-events",
+      "clipboard-read",
+      "clipboard-write",
+      "global-shortcuts",
+      "network-client",
+      "downloads"
+    ],
+    "surfaces": [
+      "settings-pane"
+    ],
+    "iconPath": null,
+    "downloadURL": "https://raw.githubusercontent.com/trffffffy/Allie-Extensions/main/releases/dropclip.droplet.zip",
+    "localSourceDir": null
+  },
+  {
+    "id": "fringe",
+    "name": "Fringe",
+    "version": "1.0.14",
+    "summary": "Volume and brightness from your trackpad's edges",
+    "description": "Fringe turns the edges of your trackpad into sliders. Start a one-finger drag in a corner and slide along the edge: the left edge sets the volume, the right edge the display brightness and the top edge the keyboard backlight, with a click from the Force Touch trackpad at every step and Droppy's own HUD in the notch.\n\nFringe only listens to the trackpad and never blocks a touch. A resting palm or a second finger never counts, a drag that wanders into the middle stops, and you can ask for a key to be held while you drag. Each edge can do something else or nothing at all, and the shelf widget pauses everything in one click.",
+    "category": "System",
+    "capabilities": [
+      "accessibility",
+      "expanded-surface",
+      "global-shortcuts",
+      "hud",
+      "screen-capture"
+    ],
+    "surfaces": [
+      "shelf-widget",
+      "settings-pane",
+      "expanded-surface",
+      "hud"
+    ],
+    "iconPath": null,
+    "downloadURL": "https://raw.githubusercontent.com/trffffffy/Allie-Extensions/main/releases/fringe.droplet.zip",
+    "localSourceDir": null
+  },
+  {
+    "id": "keys",
+    "name": "Keys",
+    "version": "1.0.3",
+    "summary": "Software license and product key vault for your shelf",
+    "description": "Keys keeps your software licenses, product keys, download links, and purchase emails organized right inside Droppy.\n\nTrack what you paid versus retail value, reveal or copy product keys with one click, search across your apps, and store license keys securely in the macOS Keychain.",
+    "category": "Productivity",
+    "capabilities": [
+      "expanded-surface",
+      "clipboard-write",
+      "global-shortcuts"
+    ],
+    "surfaces": [
+      "shelf-widget",
+      "expanded-surface",
+      "settings-pane"
+    ],
+    "iconPath": null,
+    "downloadURL": "https://raw.githubusercontent.com/trffffffy/Allie-Extensions/main/releases/keys.droplet.zip",
+    "localSourceDir": null
+  },
+  {
+    "id": "keywipe",
+    "name": "KeyWipe",
+    "version": "1.1.1",
+    "summary": "Clean your Mac's screen, keyboard, and trackpad safely.",
+    "description": "Block keyboard input, lock built-in trackpad gestures, and black out your displays so you can wipe and clean your Mac safely. Adjust default mode, trackpad lock, and shortcuts in Droppy Settings -> Droplets.",
+    "category": "productivity",
+    "capabilities": [
+      "global-shortcuts",
+      "accessibility",
+      "hud"
+    ],
+    "surfaces": [
+      "shelf-widget",
+      "live-activity",
+      "settings-pane",
+      "hud"
+    ],
+    "iconPath": null,
+    "downloadURL": "https://raw.githubusercontent.com/trffffffy/Allie-Extensions/main/releases/keywipe.droplet.zip",
+    "localSourceDir": null
+  },
+  {
+    "id": "magnify",
+    "name": "Magnify",
+    "version": "1.0.6",
+    "summary": "Live desktop magnification with clear glass optics",
+    "description": "A live ScreenCaptureKit and Metal lens with clear liquid-glass optics. Toggle with Control-1 (rebindable on Droppy's Shortcuts page) and scroll to zoom. Hold Control and scroll to resize the open lens, or Option when Zoom uses Control-scroll. Double-tap Control to pin it: while pinned, clicks and scrolling reach the app underneath, Control-scroll zooms and Control-Shift-scroll resizes. Esc dismisses.",
+    "category": "Productivity",
+    "capabilities": [
+      "global-shortcuts",
+      "menu-bar",
+      "screen-capture",
+      "accessibility",
+      "hud"
+    ],
+    "surfaces": [
+      "settings-pane",
+      "menu-bar-extra",
+      "hud"
+    ],
+    "iconPath": "icons/magnify.png",
+    "downloadURL": "https://raw.githubusercontent.com/trffffffy/Allie-Extensions/main/releases/magnify.droplet.zip",
+    "localSourceDir": null
+  },
+  {
+    "id": "openrouter-usage",
+    "name": "OpenRouter Usage",
+    "version": "1.0.9",
+    "summary": "Live OpenRouter credit balance on the shelf",
+    "description": "Shows your OpenRouter credit balance right on Droppy's shelf.\n\nPaste an API key in the droplet's settings and the widget shows what is left, what you have spent, and today / this week / this month usage. Any key shows its own limit and spend; a management key shows your whole account's credits, with a per-key breakdown. The key stays in your Keychain, the balance refreshes on an interval you choose while the widget is open, and a button takes you straight to top-ups before you run dry.",
+    "category": "ai",
+    "capabilities": [
+      "network-client"
+    ],
+    "surfaces": [
+      "shelf-widget",
+      "settings-pane"
+    ],
+    "iconPath": null,
+    "downloadURL": "https://raw.githubusercontent.com/trffffffy/Allie-Extensions/main/releases/openrouter-usage.droplet.zip",
+    "localSourceDir": null
+  },
+  {
+    "id": "pixpaw",
+    "name": "Pixpaw",
+    "version": "2.3.5",
+    "summary": "A pixel pet that lives on your desktop and helps out",
+    "description": "A little pixel pet lives on your desktop: a cat, or a bee, parrot, dinosaur, dog, hamster, chicken, giraffe, hippo, rabbit, shark, pig or a three-headed dragon, or one you draw yourself. It wanders the bottom of the screen or the whole screen, rides along on your windows, climbs the walls, bounces when you throw it, purrs when you stroke it and eats from a bowl you put down.\n\nIt tells you things in a speech bubble: notifications, calendar events (click it to join the call), song changes it dances to, headphones, the battery, the volume, and screenshots it poses for. It holds your notes and countdowns on a little sign, carries files you drop on it to Droppy's shelf, reminds you to take breaks and stretches with you, keeps you company in Pomodoro rounds, and nudges you back if you wander off to YouTube.\n\nIt works along with your coding agents. When Claude Code or Google Antigravity starts, finishes or fails, it says so, with how much of your plan is left; a tag at its side shows what the agent is doing (\"Editing App.tsx\", \"Running npm test\"); scheduled runs come over with their results. When Claude Code asks to run something or asks you a question, your pet brings it over and holds up the answers on a card: click one, or press Option-1.\n\nEvery animal has a toy of its own and its own games: a frisbee for the dog, a carrot for the rabbit, fetch for those who fetch, and the odd play-fight with a friend in a cartoon cloud of dust. Earn stars for hats, collars and, at 500, a home of its own. Festivals come on their real dates. It eats from its own bowls by itself, plays in a Playroom that opens across the shelf, and other pets drop by as guests while your coding agents work. Hold on it for a card of big buttons; where Droppy already has a tool (its notes, tasks, clipboard, meetings, capture or Pomodoro), your pet runs Droppy's for you. Everything runs on your Mac unless you choose Claude for meeting summaries or CI after a push.",
+    "category": "System",
+    "capabilities": [
+      "global-shortcuts",
+      "accessibility",
+      "calendars",
+      "apple-events",
+      "screen-capture",
+      "lock-screen",
+      "menu-bar",
+      "microphone",
+      "speech-recognition",
+      "launcher",
+      "notch-banner",
+      "hud",
+      "sound-playback",
+      "expanded-surface"
+    ],
+    "surfaces": [
+      "shelf-widget",
+      "live-activity",
+      "hud",
+      "expanded-surface",
+      "settings-pane",
+      "lock-screen-status",
+      "menu-bar-extra"
+    ],
+    "iconPath": "icons/pixpaw.png",
+    "downloadURL": "https://raw.githubusercontent.com/trffffffy/Allie-Extensions/main/releases/pixpaw.droplet.zip",
+    "localSourceDir": null
+  },
+  {
+    "id": "plane-tasks",
+    "name": "Plane Tasks",
+    "version": "1.1.8",
+    "summary": "Your open Plane tasks, on the Droppy shelf",
+    "description": "Shows open Plane work items assigned to the person behind the configured personal access token.",
+    "category": "Productivity",
+    "capabilities": [
+      "network-client"
+    ],
+    "surfaces": [
+      "shelf-widget",
+      "live-activity",
+      "settings-pane"
+    ],
+    "iconPath": "icons/plane-tasks.png",
+    "downloadURL": "https://raw.githubusercontent.com/trffffffy/Allie-Extensions/main/releases/plane-tasks.droplet.zip",
+    "localSourceDir": null
+  },
+  {
+    "id": "sales",
+    "name": "Sales",
+    "version": "1.2.2",
+    "summary": "Today's revenue, live in the notch",
+    "description": "Sales adds up what you sold across Stripe, Shopify, Lemon Squeezy, Gumroad, Dodo Payments, Polar and Paddle (including multiple stores or accounts per provider), and keeps today's total beside the notch, rolling up as orders come in, with a card on the notch for each new sale.\n\nOpen the shelf for the whole picture: today, the last 7 days or the last 30 days, each against the period before it, with a curve you can scrub. Your latest orders are listed with what was bought, by whom and how it was paid; click one for its receipt, from the gross through tax and the processor's fee to the net payout, and open it in the store's own dashboard. The Stores tab shows what each store brought in, filters the widget to one store with a click, and shows your Stripe balance. Everything is converted to the currency you choose, refunds are taken off, and you can count fees and tax out too.\n\nConnect each store with a read-only key where it offers one, and give stores custom names when you run more than one. Keys stay in your Keychain and only ever read: Sales never changes anything in your accounts. The customer names and emails your stores send are shown, never saved. Hide the amounts when you share your screen, and set a daily goal to watch it fill.",
+    "category": "Productivity",
+    "capabilities": [
+      "network-client",
+      "hud"
+    ],
+    "surfaces": [
+      "shelf-widget",
+      "live-activity",
+      "hud",
+      "settings-pane"
+    ],
+    "iconPath": null,
+    "downloadURL": "https://raw.githubusercontent.com/trffffffy/Allie-Extensions/main/releases/sales.droplet.zip",
+    "localSourceDir": null
+  },
+  {
+    "id": "stocks",
+    "name": "Stocks & Crypto",
+    "version": "1.0.8",
+    "summary": "Indian, US and crypto prices on your shelf",
+    "description": "Stocks & Crypto keeps a watchlist of Indian and US stocks, indices like NIFTY 50 and SENSEX, and crypto such as Bitcoin in rupees on your shelf. Each symbol gets a card with its price, today's change and an intraday chart, plus a badge that says whether its market is open, closed or trading around the clock. Scroll sideways to see them all, and click a card to open the symbol in a stocks app or on Yahoo Finance.\n\nSet price alerts and a HUD appears in the notch once when a price crosses your line or moves by the percentage you choose. You can also keep one symbol's change beside the notch while its market is open. Prices refresh only while the widget is on the shelf, the live activity is showing or an alert is set, and more slowly while every market on your watchlist is closed.\n\nStock and index prices are read from Yahoo Finance's website, which has no official API; crypto prices come from CoinGecko. Twelve Data is an optional fallback using your own API key. Stock and index prices can be delayed by 15 minutes or more. Stocks & Crypto is for information only and is not financial advice.",
+    "category": "productivity",
+    "capabilities": [
+      "network-client",
+      "hud"
+    ],
+    "surfaces": [
+      "shelf-widget",
+      "live-activity",
+      "settings-pane",
+      "hud"
+    ],
+    "iconPath": null,
+    "downloadURL": "https://raw.githubusercontent.com/trffffffy/Allie-Extensions/main/releases/stocks.droplet.zip",
+    "localSourceDir": null
+  },
+  {
+    "id": "teleprompter",
+    "name": "Teleprompter",
+    "version": "1.0.21",
+    "summary": "Read your script right under the camera",
+    "description": "Teleprompter puts your script on Droppy's shelf, just under the camera, so reading it in a call or a recording looks like looking at the person you are talking to.\n\nSet it up once: how fast it scrolls, how big the type is, how tall the widget is. Then import a PDF, a Word document or a text file from the widget and press Start. Every script plays with the same settings.\n\nChoose a steady pace in words a minute, or let it follow your voice word by word through the microphone, on your Mac where the language supports it. While a script is running the shelf stays open, even over a full-screen call, and the display stays awake.",
+    "category": "Productivity",
+    "capabilities": [
+      "shelf-write",
+      "microphone",
+      "speech-recognition"
+    ],
+    "surfaces": [
+      "shelf-widget",
+      "settings-pane"
+    ],
+    "iconPath": null,
+    "downloadURL": "https://raw.githubusercontent.com/trffffffy/Allie-Extensions/main/releases/teleprompter.droplet.zip",
+    "localSourceDir": null
+  },
+  {
+    "id": "thaw",
+    "name": "Thaw",
+    "version": "1.0.18",
+    "summary": "Hide and manage menu bar items, by Toni F\u00f6rster",
+    "description": "Install the official Thaw menu bar manager directly from Droppy. Thaw is developed by Toni F\u00f6rster as a modern fork of Ice, with item hiding, search, tinting, and per-display profiles. Droppy keeps Thaw up to date from the official GitHub releases; no extra tooling required.\n\nThe shelf widget puts Thaw's commands on the shelf: search the menu bar, toggle the hidden and always-hidden sections, show the Thaw Bar, hide application menus, open Thaw's settings. The settings page installs and updates Thaw, runs the same commands, and drives Thaw's own preferences over its settings URI scheme once you approve Droppy inside Thaw.",
+    "category": "System",
+    "capabilities": [
+      "network-client"
+    ],
+    "surfaces": [
+      "shelf-widget",
+      "settings-pane"
+    ],
+    "iconPath": null,
+    "downloadURL": "https://raw.githubusercontent.com/trffffffy/Allie-Extensions/main/releases/thaw.droplet.zip",
+    "localSourceDir": null
+  }
+]
