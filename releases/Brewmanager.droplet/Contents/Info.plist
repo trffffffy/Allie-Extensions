@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleExecutable</key>
+	<string>Brewmanager</string>
+	<key>CFBundleIconFile</key>
+	<string>Brewmanager</string>
+	<key>CFBundleIconName</key>
+	<string>Brewmanager</string>
+	<key>CFBundleIdentifier</key>
+	<string>app.getdroppy.droplet.brewmanager</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Brew Manager</string>
+	<key>CFBundlePackageType</key>
+	<string>BNDL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1.1.0</string>
+	<key>DroppyDropletID</key>
+	<string>brewmanager</string>
+	<key>DroppyKitABI</key>
+	<integer>1</integer>
+	<key>DroppyKitMinAPI</key>
+	<string>1.22.0</string>
+	<key>DroppyMinAppVersion</key>
+	<string>16.0.1</string>
+	<key>DroppyPermissions</key>
+	<array>
+		<string>hud</string>
+		<string>network-client</string>
+	</array>
+	<key>LSMinimumSystemVersion</key>
+	<string>26.0</string>
+	<key>NSPrincipalClass</key>
+	<string>BrewmanagerPrincipal</string>
+</dict>
+</plist>
