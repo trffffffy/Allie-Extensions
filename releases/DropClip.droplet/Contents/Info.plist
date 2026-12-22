@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleExecutable</key>
+	<string>DropClip</string>
+	<key>CFBundleIconFile</key>
+	<string>DropClip</string>
+	<key>CFBundleIconName</key>
+	<string>DropClip</string>
+	<key>CFBundleIdentifier</key>
+	<string>app.getdroppy.droplet.dropclip</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>DropClip</string>
+	<key>CFBundlePackageType</key>
+	<string>BNDL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>2.2.47</string>
+	<key>CFBundleVersion</key>
+	<string>2.2.47</string>
+	<key>DroppyDropletID</key>
+	<string>dropclip</string>
+	<key>DroppyKitABI</key>
+	<integer>1</integer>
+	<key>DroppyKitMinAPI</key>
+	<string>1.19.0</string>
+	<key>DroppyMinAppVersion</key>
+	<string>16.0.1</string>
+	<key>DroppyPermissions</key>
+	<array>
+		<string>accessibility</string>
+		<string>apple-events</string>
+		<string>clipboard-read</string>
+		<string>clipboard-write</string>
+		<string>global-shortcuts</string>
+		<string>network-client</string>
+		<string>downloads</string>
+	</array>
+	<key>NSPrincipalClass</key>
+	<string>DropClipPrincipal</string>
+</dict>
+</plist>

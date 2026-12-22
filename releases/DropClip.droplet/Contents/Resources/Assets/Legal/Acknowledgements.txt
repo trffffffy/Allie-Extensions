@@ -1,0 +1,49 @@
+DropClip: licences and acknowledgements
+=======================================
+
+DropClip is Droppy's fork of OpenClip, taken while OpenClip was licensed under
+the MIT License, and is itself licensed under the MIT License. It contains:
+
+1. DropClip (MIT License)
+   Copyright (c) 2026 Ganesh M and OpenClip Contributors
+   Copyright (c) 2026 Jordy Spruit (DropClip)
+   Full text: DropClip-LICENSE.txt
+
+2. OpenSelection (Apache License, Version 2.0)
+   Copyright 2026 Ganesh M.
+   Full text: OpenSelection-LICENSE.txt; its notice: OpenSelection-NOTICE.txt
+   Modified by Droppy: CursorClassifier.swift (keeps the cursor image's pixel
+   data alive for the whole scan and checks its length),
+   OpenSelectionMonitor.swift (main-thread callouts go through DroppyMainThread
+   instead of MainActor.assumeIsolated), AppMatching.swift,
+   SelectionConfiguration.swift, PasteboardCopyEngine.swift and
+   SelectionRetrievalCoordinator.swift (Microsoft OneNote is read by copying
+   through Edit > Copy, with a longer copy deadline; copies are bound to their
+   request; Chromium and Electron web content is switched on; a timed-out
+   inspect still allows a copy; the clipboard is restored when an app rewrites
+   a copy mid-read; no copy is posted when the focused text control reports
+   nothing selected and Edit > Copy is disabled; in an app that shows none of
+   its text to Accessibility, such as Telegram, the selection gesture justifies
+   the copy), AXElementInspector.swift
+   (optional window search, and the requesting app when no focused application
+   is named), AXMenuNavigator.swift (authorizes delayed presses, may leave
+   the enabled check to the app, and logs a press the app did not accept) and
+   CopyTriggerGate.swift (only the window a click at the pointer would land on
+   can be an overlay that swallows the copy). AXElementInspector.swift,
+   AXMenuNavigator.swift, AXWebAreaStrategy.swift, PasteAvailabilityProbe.swift,
+   SelectionRetrievalCoordinator.swift and SelectionReplacer.swift also exclude
+   host-process targets at accessibility read and action boundaries.
+   The inspector and coordinator also bind live selection reads to one requesting
+   process and reject mismatched focused application roots. DropClip's
+   MacSelectionMonitor.swift rechecks the source process before delayed delivery.
+   Each modified file says so.
+
+3. KeyboardShortcuts by Sindre Sorhus (MIT License)
+   Copyright (c) Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
+   Full text: KeyboardShortcuts-LICENSE.txt
+   DropClip re-implements the part of this package's API that OpenClip uses.
+
+DropClip is not affiliated with or endorsed by the OpenClip project. "OpenClip"
+is named only to say where DropClip's source comes from.
+
+Source code: https://gitlab.com/droppyformac1/droplets/-/tree/main/droplets/dropclip

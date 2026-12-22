@@ -6,7 +6,12 @@ KIT_SCRIPT="$KIT_ROOT/Scripts/build-droplet.sh"
 EXT_DIR="$ROOT/Extentiones/Extentiones-main/Extentiones-files"
 OUT_RELEASES="$ROOT/Allie-Extensions-Store/releases"
 TMP_ROOT="/tmp/allie-ext-build"
-ARCHS="${ALLIE_BUILD_ARCHS:-arm64}"
+REQUESTED_ARCHS="${ALLIE_BUILD_ARCHS:-arm64}"
+case "$REQUESTED_ARCHS" in
+  universal) SLICES="arm64 x86_64"; ARCH_ARG="universal" ;;
+  arm64|x86_64) SLICES="$REQUESTED_ARCHS"; ARCH_ARG="$REQUESTED_ARCHS" ;;
+  *) echo "error: ALLIE_BUILD_ARCHS must be arm64, x86_64 or universal" >&2; exit 2 ;;
+esac
 JOBS="${ALLIE_BUILD_JOBS:-2}"
 ONLY="${ALLIE_BUILD_ONLY:-}"
 mkdir -p "$OUT_RELEASES" "$TMP_ROOT/logs"
@@ -20,11 +25,11 @@ build_kit_framework() {
   local fw="$cache/framework/DroppyKit.framework"
   if [ -f "$fw/Versions/A/DroppyKit" ] && [ -d "$fw/Versions/A/Modules" ]; then
     local all_archs=1
-    for slice in $ARCHS; do
+    for slice in $SLICES; do
       lipo -archs "$fw/Versions/A/DroppyKit" 2>/dev/null | grep -qw "$slice" || all_archs=0
     done
     if [ "$all_archs" = "1" ]; then
-      echo "=== Reusing shared DroppyKit ($ARCHS) ==="
+      echo "=== Reusing shared DroppyKit ($SLICES) ==="
       export DROPPYKIT_PREBUILT_FRAMEWORK="$fw"
       return 0
     fi
@@ -32,7 +37,7 @@ build_kit_framework() {
   rm -rf "$cache"
   mkdir -p "$fw/Versions/A/Modules"
   local libs=()
-  for slice in $ARCHS; do
+  for slice in $SLICES; do
     echo "=== Building shared DroppyKit ($slice) ==="
     (cd "$KIT_ROOT" && swift build \
       --target DroppyKit --configuration release --arch "$slice" \
@@ -120,7 +125,7 @@ text = re.sub(r"\.package\(\s*url:\s*\"[^\"]*droppykit\.git\"[^)]*\)", f".packag
 pkg.write_text(text)
 ' "$work" "$TMP_ROOT/droppykit"
 
-  if (cd "$work" && bash "$KIT_SCRIPT" --arch "$ARCHS") > "$log" 2>&1; then
+  if (cd "$work" && bash "$KIT_SCRIPT" --arch "$ARCH_ARG") > "$log" 2>&1; then
     local bundle
     bundle=$(find "$work/.build" -maxdepth 3 -name "*.droplet" -type d | head -n 1)
     if [ -z "$bundle" ]; then
@@ -149,10 +154,16 @@ while IFS=$'\t' read -r name id; do
   pids+=("$!")
   if [ "${#pids[@]}" -ge "$JOBS" ]; then
     wait "${pids[0]}" || true
-    pids=("${pids[@]:1}")
+    if [ "${#pids[@]}" -gt 1 ]; then
+      pids=("${pids[@]:1}")
+    else
+      pids=()
+    fi
   fi
 done < "$TMP_ROOT/build-plan.tsv"
-for pid in "${pids[@]}"; do wait "$pid" || true; done
+if [ "${#pids[@]}" -gt 0 ]; then
+  for pid in "${pids[@]}"; do wait "$pid" || true; done
+fi
 
 failed=0
 while IFS=$'\t' read -r name id; do

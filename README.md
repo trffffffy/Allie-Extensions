@@ -3,10 +3,10 @@
 Ready-to-push GitHub repository for Allie Extensions (`DroppyKit` droplets).
 
 ## Contents
-- `catalog.json` — Extension store index (18 extensions)
+- `catalog.json` — Extension store index (22 extensions)
 - `icons/` — Extension icons
 - `releases/` — Built `.droplet.zip` bundles
-- `build-all.sh` — Script to rebuild all 18 `.droplet.zip` bundles locally
+- `build-all.sh` — Script to rebuild all 22 `.droplet.zip` bundles locally
 
 ## 1. Build All Bundles (if not already built)
 ```bash

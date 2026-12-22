@@ -1,0 +1,40 @@
+{
+  "id": "plane-tasks",
+  "name": "Plane Tasks",
+  "version": "1.1.8",
+  "summary": "Your open Plane tasks, on the Allie shelf",
+  "description": "Shows open Plane work items assigned to the person behind the configured personal access token.",
+  "category": "Productivity",
+  "kit": {
+    "abi": 1,
+    "minAPI": "1.9.0"
+  },
+  "minAppVersion": "15.3.0",
+  "minMacOS": "15.0",
+  "capabilities": [
+    "network-client"
+  ],
+  "surfaces": [
+    "shelf-widget",
+    "live-activity",
+    "settings-pane"
+  ],
+  "icon": "PlaneTasks.icon",
+  "creator": {
+    "name": "malumsz",
+    "kind": "community",
+    "url": "https://github.com/malumsz",
+    "avatar": "Creator.png",
+    "gitlab": "malumsz"
+  },
+  "source": {
+    "repository": "https://gitlab.com/droppyformac1/droplets/-/tree/main/droplets/plane-tasks",
+    "license": "MIT"
+  },
+  "keywords": [
+    "Plane",
+    "tasks",
+    "assigned",
+    "productivity"
+  ]
+}

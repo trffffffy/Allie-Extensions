@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleExecutable</key>
+	<string>Openchamber</string>
+	<key>CFBundleIconFile</key>
+	<string>Openchamber</string>
+	<key>CFBundleIconName</key>
+	<string>Openchamber</string>
+	<key>CFBundleIdentifier</key>
+	<string>app.getdroppy.droplet.openchamber</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>OpenChamber</string>
+	<key>CFBundlePackageType</key>
+	<string>BNDL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.2.0</string>
+	<key>CFBundleVersion</key>
+	<string>1.2.0</string>
+	<key>DroppyDropletID</key>
+	<string>openchamber</string>
+	<key>DroppyKitABI</key>
+	<integer>1</integer>
+	<key>DroppyKitMinAPI</key>
+	<string>1.35.0</string>
+	<key>DroppyMinAppVersion</key>
+	<string>16.0.1</string>
+	<key>DroppyPermissions</key>
+	<array>
+		<string>network-client</string>
+		<string>hud</string>
+		<string>shelf-write</string>
+		<string>global-shortcuts</string>
+		<string>lock-screen</string>
+		<string>command-center</string>
+		<string>expanded-surface</string>
+		<string>microphone</string>
+		<string>speech-recognition</string>
+	</array>
+	<key>NSPrincipalClass</key>
+	<string>OpenchamberPrincipal</string>
+</dict>
+</plist>

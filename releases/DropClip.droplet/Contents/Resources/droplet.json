@@ -1,0 +1,52 @@
+{
+  "id": "dropclip",
+  "name": "DropClip",
+  "version": "2.2.47",
+  "summary": "Select text anywhere, act on it instantly",
+  "description": "Select text anywhere and a pill appears beside it with copy, search, AI rewrite and every action you set up, on Allie's own Dynamic Glass. Hold the mouse to summon it, or press its shortcut to search every action; add your own snippets, links and scripts, install extensions from a file, and bring your own AI provider or run one on your Mac.\n\nDropClip runs inside Allie, so there is no separate app to install. Every setting is a page of Allie's own Settings window, under DropClip, and every shortcut is on Allie's Shortcuts page. Coming from the standalone OpenClip app, import your compatible settings, actions, shortcuts, extensions and saved AI keys with one click in DropClip's settings, then restart Allie to apply them. Based on OpenClip by Ganesh M, under the MIT License.",
+  "category": "Productivity",
+  "kit": {
+    "abi": 1,
+    "minAPI": "1.19.0"
+  },
+  "minAppVersion": "16.0.1",
+  "capabilities": [
+    "accessibility",
+    "apple-events",
+    "clipboard-read",
+    "clipboard-write",
+    "global-shortcuts",
+    "network-client",
+    "downloads"
+  ],
+  "capabilityReasons": {
+    "accessibility": "Reads the text you select in other apps and pastes rewritten or formatted results back in place.",
+    "apple-events": "Runs AppleScript and browser actions on the frontmost app when you trigger them from the selection bar."
+  },
+  "surfaces": [
+    "settings-pane"
+  ],
+  "icon": "DropClip.icon",
+  "creator": {
+    "name": "Allie",
+    "kind": "droppy",
+    "url": "https://getdroppy.app",
+    "avatar": "Creator.png",
+    "gitlab": "droppyformac"
+  },
+  "source": {
+    "repository": "https://gitlab.com/droppyformac1/droplets/-/tree/main/droplets/dropclip",
+    "license": "MIT AND Apache-2.0"
+  },
+  "screenshots": [],
+  "keywords": [
+    "dropclip",
+    "text",
+    "selection",
+    "popup",
+    "ai",
+    "rewrite",
+    "snippets",
+    "extensions"
+  ]
+}

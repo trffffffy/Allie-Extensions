@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleExecutable</key>
+	<string>AiReceipt</string>
+	<key>CFBundleIconFile</key>
+	<string>AiStats</string>
+	<key>CFBundleIconName</key>
+	<string>AiStats</string>
+	<key>CFBundleIdentifier</key>
+	<string>app.getdroppy.droplet.ai-receipt</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>AI Stats</string>
+	<key>CFBundlePackageType</key>
+	<string>BNDL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.14</string>
+	<key>CFBundleVersion</key>
+	<string>1.0.14</string>
+	<key>DroppyDropletID</key>
+	<string>ai-receipt</string>
+	<key>DroppyKitABI</key>
+	<integer>1</integer>
+	<key>DroppyKitMinAPI</key>
+	<string>1.11.0</string>
+	<key>DroppyMinAppVersion</key>
+	<string>15.3.0</string>
+	<key>DroppyPermissions</key>
+	<array>
+		<string>hud</string>
+		<string>expanded-surface</string>
+		<string>shelf-read</string>
+		<string>shelf-write</string>
+	</array>
+	<key>NSPrincipalClass</key>
+	<string>AiReceiptPrincipal</string>
+</dict>
+</plist>

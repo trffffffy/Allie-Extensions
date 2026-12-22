@@ -1,0 +1,46 @@
+{
+  "id": "ai-receipt",
+  "name": "AI Stats",
+  "version": "1.0.14",
+  "summary": "Everything about you and AI, printed as a receipt.",
+  "description": "A receipt for your AI life. AI Stats reads your AI coding sessions (Claude Code and Codex, more on the way) and your git history on this Mac and prints what it adds up to: hours with AI today, this week and all time, what it would have cost at API prices next to what your plan cost, words the AI wrote you against words you typed, commits with an AI co-author, lines of AI code still in your repos, your busiest hour and day, your longest session and streak, and nights you were still going past midnight.\n\nThe shelf widget shows the total and two highlights; Receipt opens the whole thing on the shelf. Pick any day from the strip under the title and the receipt becomes that day's, every number typing itself out. Tap the barcode for Rewards: dozens of achievements, each with silver, gold and a holographic platinum tier, dated the day you actually earned them; new ones drop a notch card with confetti.\n\nSettings: refresh every 1, 6, 12 or 24 hours, your plan, themes for the numbers (holidays included), and a switch for every section of the receipt.\n\nEverything stays on this Mac. No network at all. It reads transcripts and git history read-only and saves only counts, never what you or the AI wrote; word stats keep plain dictionary words and skip anything that looks like a secret, path, address, link or ID.",
+  "category": "Productivity",
+  "kit": {
+    "abi": 1,
+    "minAPI": "1.11.0"
+  },
+  "minAppVersion": "15.3.0",
+  "capabilities": [
+    "hud",
+    "expanded-surface",
+    "shelf-read",
+    "shelf-write"
+  ],
+  "surfaces": [
+    "shelf-widget",
+    "expanded-surface",
+    "hud",
+    "settings-pane"
+  ],
+  "icon": "AiStats.icon",
+  "creator": {
+    "name": "Bolly",
+    "kind": "community",
+    "avatar": "Creator.png",
+    "gitlab": "userbolly"
+  },
+  "source": {
+    "repository": "https://gitlab.com/droppyformac1/droplets/-/tree/main/droplets/ai-receipt",
+    "license": "MIT"
+  },
+  "screenshots": [],
+  "keywords": [
+    "ai",
+    "claude",
+    "codex",
+    "stats",
+    "tokens",
+    "receipt",
+    "usage"
+  ]
+}

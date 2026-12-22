@@ -1,0 +1,88 @@
+{
+  "id": "pixpaw",
+  "name": "Pixpaw",
+  "version": "2.3.5",
+  "summary": "A pixel pet that lives on your desktop and helps out",
+  "description": "A little pixel pet lives on your desktop: a cat, or a bee, parrot, dinosaur, dog, hamster, chicken, giraffe, hippo, rabbit, shark, pig or a three-headed dragon, or one you draw yourself. It wanders the bottom of the screen or the whole screen, rides along on your windows, climbs the walls, bounces when you throw it, purrs when you stroke it and eats from a bowl you put down.\n\nIt tells you things in a speech bubble: notifications, calendar events (click it to join the call), song changes it dances to, headphones, the battery, the volume, and screenshots it poses for. It holds your notes and countdowns on a little sign, carries files you drop on it to Allie's shelf, reminds you to take breaks and stretches with you, keeps you company in Pomodoro rounds, and nudges you back if you wander off to YouTube.\n\nIt works along with your coding agents. When Claude Code or Google Antigravity starts, finishes or fails, it says so, with how much of your plan is left; a tag at its side shows what the agent is doing (\"Editing App.tsx\", \"Running npm test\"); scheduled runs come over with their results. When Claude Code asks to run something or asks you a question, your pet brings it over and holds up the answers on a card: click one, or press Option-1.\n\nEvery animal has a toy of its own and its own games: a frisbee for the dog, a carrot for the rabbit, fetch for those who fetch, and the odd play-fight with a friend in a cartoon cloud of dust. Earn stars for hats, collars and, at 500, a home of its own. Festivals come on their real dates. It eats from its own bowls by itself, plays in a Playroom that opens across the shelf, and other pets drop by as guests while your coding agents work. Hold on it for a card of big buttons; where Allie already has a tool (its notes, tasks, clipboard, meetings, capture or Pomodoro), your pet runs Allie's for you. Everything runs on your Mac unless you choose Claude for meeting summaries or CI after a push.",
+  "category": "System",
+  "kit": {
+    "abi": 1,
+    "minAPI": "1.32.0"
+  },
+  "minAppVersion": "16.2.1",
+  "capabilities": [
+    "global-shortcuts",
+    "accessibility",
+    "calendars",
+    "apple-events",
+    "screen-capture",
+    "lock-screen",
+    "menu-bar",
+    "microphone",
+    "speech-recognition",
+    "launcher",
+    "notch-banner",
+    "hud",
+    "sound-playback",
+    "expanded-surface"
+  ],
+  "capabilityReasons": {
+    "accessibility": "Reads notification banners, nudges on distraction sites, and controls browser lofi playback.",
+    "calendars": "Announces upcoming calendar events and lets you click your pet to join calls.",
+    "apple-events": "Pauses Apple Music or Spotify and captures whole web pages from supported browsers.",
+    "screen-capture": "Captures system audio for meeting notes and renders full-page browser screenshots.",
+    "microphone": "Listens when you talk to your pet and records your voice for meeting notes.",
+    "speech-recognition": "Transcribes spoken commands and meeting notes on your Mac."
+  },
+  "surfaces": [
+    "shelf-widget",
+    "live-activity",
+    "hud",
+    "expanded-surface",
+    "settings-pane",
+    "lock-screen-status",
+    "menu-bar-extra"
+  ],
+  "icon": "Pixpaw.icon",
+  "creator": {
+    "name": "Josak Cat",
+    "kind": "community",
+    "avatar": "Creator.png",
+    "gitlab": "Josakcat"
+  },
+  "source": {
+    "repository": "https://gitlab.com/droppyformac1/droplets/-/tree/main/droplets/pixpaw",
+    "license": "MIT"
+  },
+  "screenshots": [
+    "Screenshot-36.png",
+    "Screenshot-47.png",
+    "Screenshot-48.png",
+    "Screenshot-37.png",
+    "Screenshot-38.png",
+    "Screenshot-39.png",
+    "Screenshot-40.png",
+    "Screenshot-41.png"
+  ],
+  "keywords": [
+    "cat",
+    "pet",
+    "desktop pet",
+    "neko",
+    "pixel",
+    "dog",
+    "hamster",
+    "rabbit",
+    "shark",
+    "custom pet",
+    "pomodoro",
+    "to-do",
+    "screenshot",
+    "countdown",
+    "claude",
+    "fetch",
+    "gif",
+    "antigravity",
+    "lofi"
+  ]
+}
